@@ -23,7 +23,7 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`antialiased ${inter.variable}`}>
       <head>
         <Script
-          src={`https://maps.googleapis.com/maps/api/js?key=AIzaSyA4WvieKAF244D5NoE4DceVPTYw_UndgEQ&libraries=places&callback=Function.prototype`}
+           src={`https://maps.googleapis.com/maps/api/js?key=${process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY}&libraries=places&callback=Function.prototype`}
           strategy="afterInteractive"
         />
       </head>
